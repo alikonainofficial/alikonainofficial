@@ -10,7 +10,7 @@ I work closely with users and engineering teams to clarify requirements, impleme
 
 ## Selected Projects
 
-### [Voice Notes Web App](https://github.com/alikonainofficial/speechify)
+### [Voice Notes Web App](https://alikonainofficial.github.io/voice-notes/)
 
 A web application for recording audio, viewing live transcription, and editing or copying the result. Uses Socket.IO for audio streaming and Deepgram for transcription.
 
